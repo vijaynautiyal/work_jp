@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Import Master CSS */
+@import './master.css';
+
 :root {
   --color-background: #ffffff;
   --color-scrollbar: rgb(224, 224, 224);
