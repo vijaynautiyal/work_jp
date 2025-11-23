@@ -1,5 +1,4 @@
 import React, { FC, ReactNode } from 'react'
-import Box from '@mui/material/Box'
 import SiteNavbar from '@/components/layout/SiteNavbar'
 import SiteFooter from '@/components/layout/SiteFooter'
 
@@ -9,13 +8,13 @@ interface Props {
 
 const MainLayout: FC<Props> = ({ children }) => {
   return (
-    <Box component="main">
+    <main className="min-h-screen bg-white">
       <SiteNavbar />
-      <Box sx={{ paddingTop: '80px' }}>
+      <div className="pt-20">
         {children}
-      </Box>
+      </div>
       <SiteFooter />
-    </Box>
+    </main>
   )
 }
 
